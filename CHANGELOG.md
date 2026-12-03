@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.1.2] - 2026-12-03
+
+- Synchronize contribution documentation, development dependencies, CI and release metadata.
+- Preserve compiled CLI bytes and document the historical CLI version literal; no runtime behavior changes.
+
 ## 2.1.0 — 2026-10-31
 
 - Substituída CLI que executava uma única checagem por motor de postura com verificações locais reais de segredos, dependências e workflows GitHub.
